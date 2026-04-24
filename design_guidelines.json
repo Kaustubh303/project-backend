@@ -1,0 +1,84 @@
+{
+  "theme": "Premium Clinical",
+  "archetype": "Archetype 5 (Jewel & Luxury) / Medical Premium",
+  "mode": "light_and_dark",
+  "colors": {
+    "light": {
+      "primary": "#047857",
+      "primary_hover": "#065f46",
+      "secondary": "#1e3a8a",
+      "background": "#f8fafc",
+      "surface": "#ffffff",
+      "text": "#0f172a",
+      "text_muted": "#475569",
+      "border": "#e2e8f0",
+      "accent": "#f59e0b"
+    },
+    "dark": {
+      "primary": "#10b981",
+      "primary_hover": "#34d399",
+      "secondary": "#bfdbfe",
+      "background": "#020617",
+      "surface": "#0f172a",
+      "text": "#f8fafc",
+      "text_muted": "#94a3b8",
+      "border": "#1e293b",
+      "accent": "#fbbf24"
+    }
+  },
+  "typography": {
+    "heading_font": "Outfit, sans-serif",
+    "body_font": "Manrope, sans-serif",
+    "h1": "text-4xl sm:text-5xl tracking-tight font-light",
+    "h2": "text-2xl sm:text-3xl tracking-tight font-medium",
+    "h3": "text-xl sm:text-2xl font-medium",
+    "body": "text-base leading-relaxed",
+    "label": "text-xs tracking-[0.2em] uppercase font-bold"
+  },
+  "layout_and_spacing": {
+    "dashboard_grid": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6",
+    "card_padding": "p-6",
+    "section_spacing": "py-12 md:py-16",
+    "alignment": "Left-align for data, labels, inputs. Center for standalone empty states."
+  },
+  "components": {
+    "cards": "Flat background, 1px subtle border (border-border), no shadow by default. Hover: shadow-lg, -translate-y-1, darker border. For dark mode, use bg-slate-900 border-slate-800.",
+    "buttons": "Primary: bg-emerald-600 text-white hover:bg-emerald-700. Secondary: bg-transparent border border-emerald-600 text-emerald-600 hover:bg-emerald-50. Dark mode primary: bg-emerald-500 text-slate-950.",
+    "tables": "Grid Borders style. border-collapse, subtle borders on bottom of rows. Header text-xs uppercase tracking-[0.1em] text-muted.",
+    "modals": "Glassmorphism overlay (backdrop-blur-xl bg-slate-900/60). Solid surface for the modal content with 1px inner stroke.",
+    "sidebar": "Fixed width, solid background (Slate 900 for dark mode, Slate 50 for light mode with border-r). Active link highlighted with Emerald text and subtle Emerald background.",
+    "queue_token": "The 'Tracing Beam' style: Active token card gets a glowing Emerald border and scale effect (framer-motion).",
+    "recharts": "Use theme colors. Tooltip must have solid background matching surface color with border. No transparent tooltips.",
+    "forms": "Use Shadcn customized inputs. Focus states: ring-2 ring-emerald-500 ring-offset-background."
+  },
+  "media": {
+    "hero_login_bg": {
+      "url": "https://images.unsplash.com/photo-1776659959825-59d28b50dd65?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBob3NwaXRhbCUyMGJ1aWxkaW5nJTIwZXh0ZXJpb3J8ZW58MHx8fHwxNzc3MDI3NzE0fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Modern hospital building exterior used for the login/landing page background behind a glassmorphism auth card."
+    },
+    "logo": {
+      "url": "https://images.unsplash.com/photo-1762939079730-23708c0dd337?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwxfHxtZWRpY2FsJTIwY2xpbmljJTIwbG9nb3xlbnwwfHx8fDE3NzcwMjc3MTR8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract medical clinic logo placeholder."
+    },
+    "doctor_avatar_1": {
+      "url": "https://images.pexels.com/photos/5452293/pexels-photo-5452293.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Professional male doctor avatar."
+    },
+    "doctor_avatar_2": {
+      "url": "https://images.pexels.com/photos/4173251/pexels-photo-4173251.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Professional female doctor avatar."
+    },
+    "patient_avatar": {
+      "url": "https://images.unsplash.com/photo-1611690061248-5f8f327e4551?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwyfHxmZW1hbGUlMjBwYXRpZW50JTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3MDI3NzE0fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Patient avatar for appointment history."
+    },
+    "clinic_interior": {
+      "url": "https://images.pexels.com/photos/7108324/pexels-photo-7108324.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Clinic interior for empty states or dashboard banners."
+    }
+  },
+  "icons": "lucide-react",
+  "motion_and_interactions": "Micro-interactions for hover states. Page transitions using framer-motion (opacity 0 to 1, y: 10 to 0). Progress bar for queue updates smoothly.",
+  "testing": "All interactive elements MUST include data-testid attribute (e.g., data-testid='login-btn', data-testid='book-appointment').",
+  "instructions_to_main_agent": "Implement a full frontend app with React Router. Set up a Layout component with Role-based sidebar. Use Tailwind Context for dark mode. Use Recharts for analytics on Admin and Doctor dashboards. Emphasize a premium clinical feel using Outfit font for headers and Manrope for body text. Enforce strict contrast. Build the auth page as a glassmorphism card over the hero_login_bg. Build RoleSwitcher component."
+}
