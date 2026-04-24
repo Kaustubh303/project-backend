@@ -28,12 +28,12 @@ const NAV_CONFIG = {
     { to: "/doctor/notifications", label: "Notifications", icon: Bell },
   ],
   receptionist: [
-    { to: "/reception", label: "Overview", icon: LayoutDashboard, end: true },
-    { to: "/reception/register", label: "Register Patient", icon: UserPlus },
-    { to: "/reception/book", label: "Book Appointment", icon: CalendarDays },
-    { to: "/reception/queue", label: "Queue", icon: ListOrdered },
-    { to: "/reception/doctors", label: "Doctor Availability", icon: Stethoscope },
-    { to: "/reception/notifications", label: "Notifications", icon: Bell },
+    { to: "/receptionist", label: "Overview", icon: LayoutDashboard, end: true },
+    { to: "/receptionist/register", label: "Register Patient", icon: UserPlus },
+    { to: "/receptionist/book", label: "Book Appointment", icon: CalendarDays },
+    { to: "/receptionist/queue", label: "Queue", icon: ListOrdered },
+    { to: "/receptionist/doctors", label: "Doctor Availability", icon: Stethoscope },
+    { to: "/receptionist/notifications", label: "Notifications", icon: Bell },
   ],
   patient: [
     { to: "/patient", label: "Overview", icon: LayoutDashboard, end: true },

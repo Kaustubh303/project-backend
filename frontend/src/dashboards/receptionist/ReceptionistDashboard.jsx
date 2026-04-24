@@ -54,9 +54,9 @@ export default function ReceptionistDashboard() {
       </div>
 
       <div className="flex flex-wrap gap-2">
-        <Button asChild><Link to="/reception/register">Register new patient</Link></Button>
-        <Button asChild variant="outline"><Link to="/reception/book">Book appointment</Link></Button>
-        <Button asChild variant="outline"><Link to="/reception/queue">Manage queue</Link></Button>
+        <Button asChild><Link to="/receptionist/register">Register new patient</Link></Button>
+        <Button asChild variant="outline"><Link to="/receptionist/book">Book appointment</Link></Button>
+        <Button asChild variant="outline"><Link to="/receptionist/queue">Manage queue</Link></Button>
       </div>
     </div>
   );

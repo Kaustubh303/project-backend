@@ -4,8 +4,6 @@ import { Navbar } from "../components/Navbar";
 import { Outlet } from "react-router-dom";
 import { NotificationProvider } from "../context/NotificationContext";
 import { useAuth } from "../context/AuthContext";
-import { Toaster } from "../components/ui/sonner";
-
 export const DashboardLayout = () => {
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const { user } = useAuth();
@@ -24,7 +22,6 @@ export const DashboardLayout = () => {
             <span className="label-eyebrow">v1.0 · Demo</span>
           </footer>
         </div>
-        <Toaster richColors position="top-right" />
       </div>
     </NotificationProvider>
   );

@@ -62,7 +62,7 @@ export const AppRoutes = () => (
       </Route>
 
       {/* Receptionist */}
-      <Route path="/reception" element={<ProtectedRoute><RoleGuard roles={["receptionist"]}><DashboardLayout /></RoleGuard></ProtectedRoute>}>
+      <Route path="/receptionist" element={<ProtectedRoute><RoleGuard roles={["receptionist"]}><DashboardLayout /></RoleGuard></ProtectedRoute>}>
         <Route index element={<ReceptionistDashboard />} />
         <Route path="register" element={<PatientRegistration />} />
         <Route path="book" element={<ReceptionBookAppointment />} />
